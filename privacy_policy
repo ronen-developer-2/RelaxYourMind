@@ -1,0 +1,37 @@
+# Privacy Policy for Relax Your Mind
+
+**Effective Date:** June 21, 2026
+
+This Privacy Policy describes how the **Relax Your Mind** Chrome Extension ("we", "our", "us") handles user information. We are committed to protecting your privacy and ensuring you have a safe and relaxing experience.
+
+---
+
+### 1. No Data Collection or Transmission
+We believe that your personal data belongs to you. 
+- **No Personal Information:** The **Relax Your Mind** extension does not collect, record, or track any personally identifiable information (PII), such as your name, email address, IP address, or location.
+- **No Browsing History:** The extension does not monitor, collect, or store your browsing activity, history, or the websites you visit.
+- **No Data Transmission:** No data is transmitted to external servers, third-party analytics platforms, or advertisers. Everything runs 100% locally on your machine.
+
+### 2. Local Storage and Settings
+To provide a personalized and persistent experience, the extension saves your user preferences.
+- **What is Stored:** We only store local configuration preferences, such as:
+  - Breathing guide visibility and preferred pattern (e.g., box breathing)
+  - Fluid simulation settings (brightness, sharpness, speed, viscosity, color palette, auto-pilot, bloom, shading)
+- **How it is Stored:** These settings are stored locally on your device using the standard Chrome extension storage API (`chrome.storage.local`) or fallback web browser `localStorage`.
+- **Data Deletion:** Your settings are deleted automatically when you uninstall the extension. You can also clear these settings at any time by clicking the "Reset Settings" button in the extension settings panel or clearing your browser's extension data.
+
+### 3. Permissions Justification
+When installing the extension, your browser may display permission prompts. Here is why they are requested:
+- **`storage`:** This permission is used solely to save your simulation and breathing guide preferences on your device so they are preserved the next time you open the extension.
+
+### 4. Third-Party Services
+The **Relax Your Mind** extension does not integrate with any third-party APIs, analytics tools, or advertising services. No data is shared with or sold to third parties.
+
+### 5. Children's Privacy
+Because we do not collect any personal information, the extension is safe for users of all ages, including children. We do not knowingly collect or solicit any data from anyone.
+
+### 6. Changes to this Privacy Policy
+We may update this Privacy Policy from time to time to reflect updates in browser requirements or extension features. Any changes will be published directly in the extension's repository or documentation.
+
+### 7. Contact Us
+If you have any questions or feedback about this Privacy Policy or the **Relax Your Mind** extension, please contact us by opening an issue on our official repository.
